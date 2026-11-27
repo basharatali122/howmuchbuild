@@ -4,28 +4,28 @@ import JsonLd from "@/components/JsonLd";
 import { SITE_URL, SITE_NAME } from "@/lib/siteConfig";
 
 export const metadata = {
-  title: "How to Pour a Concrete Slab: Step-by-Step Guide for DIYers",
+  title: "How to Pour a Concrete Slab: Step-by-Step DIY Guide",
   description:
-    "A step-by-step guide to pouring a small concrete slab: planning, layout, excavation, forms, gravel base, rebar and wire mesh basics, ordering concrete, finishing, curing, and common mistakes to avoid.",
+    "Learn how to lay and install a concrete slab step by step: planning, forms, gravel base, pouring, finishing, and curing, with the mistakes to avoid.",
   alternates: {
     canonical: `${SITE_URL}/guides/how-to-pour-a-concrete-slab`,
   },
   openGraph: {
-    title: `How to Pour a Concrete Slab | ${SITE_NAME} Guides`,
+    title: `How to Pour a Concrete Slab: Step-by-Step DIY Guide | ${SITE_NAME} Guides`,
     description:
-      "Plan, form, pour, finish, and cure a small concrete slab yourself — the full DIY sequence explained.",
+      "Learn how to lay and install a concrete slab step by step: planning, forms, gravel base, pouring, finishing, and curing.",
     url: `${SITE_URL}/guides/how-to-pour-a-concrete-slab`,
     type: "article",
     images: [
       {
         url:
           "/og?title=" +
-          encodeURIComponent(`How to Pour a Concrete Slab | ${SITE_NAME} Guides`) +
+          encodeURIComponent(`How to Pour a Concrete Slab: Step-by-Step DIY Guide | ${SITE_NAME} Guides`) +
           "&sub=" +
-          encodeURIComponent("Plan, form, pour, finish, and cure a small concrete slab yourself — the full DIY sequence explained."),
+          encodeURIComponent("Learn how to lay and install a concrete slab step by step: planning, forms, gravel base, pouring, finishing, and curing."),
         width: 1200,
         height: 630,
-        alt: `How to Pour a Concrete Slab | ${SITE_NAME} Guides`,
+        alt: `How to Pour a Concrete Slab: Step-by-Step DIY Guide | ${SITE_NAME} Guides`,
       },
     ],
   },
@@ -62,6 +62,18 @@ const FAQ_ITEMS = [
   {
     q: "Why did my slab crack?",
     a: "Most cracks come from a few usual suspects: no control joints, the slab drying too fast (poor curing), too much water in the mix, or an uneven/uncompacted base. Control joints, proper curing, and a solid base prevent most of them.",
+  },
+  {
+    q: "How do I lay a concrete slab step by step?",
+    a: "The sequence is: plan the size and thickness and call 811 before you dig, mark the layout square with the 3-4-5 trick, excavate and compact a 4-inch gravel base, set and level the forms, place mesh or rebar on chairs, order the concrete, then pour, screed, float, cut control joints, and cure it. Each step is covered in detail in this guide.",
+  },
+  {
+    q: "How do I install a concrete slab myself?",
+    a: "Installing a slab yourself is the same DIY sequence as pouring one: layout, excavation, gravel base, forms, reinforcement, pour, finish, and cure. It is realistic for small slabs such as patios and shed floors. Anything structural, such as foundations or load-bearing slabs, needs a professional engineer, and your local building department can tell you whether a permit is required.",
+  },
+  {
+    q: "Can I pour a concrete slab by myself?",
+    a: "Yes, for a small slab, if you plan the pour and have the tools and at least one helper ready before the concrete arrives. Mixing bagged concrete by hand is heavy work, and ready-mix is usually the better choice above about 1-2 cubic yards. Concrete waits for no one, so have wheelbarrows, a screed board, floats, trowels, and a groover on site before you start.",
   },
 ];
 

@@ -185,6 +185,14 @@ export default function ConcreteBagsCalculatorPage() {
           The same slab needs <strong>75 sixty-pound bags</strong> (82 with
           waste) or <strong>112 forty-pound bags</strong> (123 with waste).
         </p>
+        <p>
+          Once you have your bag count, the next step is the pour itself. Our{" "}
+          <Link href="/guides/how-to-pour-a-concrete-slab">
+            step-by-step guide to pouring a concrete slab
+          </Link>{" "}
+          walks through the rest of the job: forms, gravel base, pouring,
+          finishing, and curing.
+        </p>
 
         <h2 id="fence-post-example">Worked example: fence post holes (with post displacement)</h2>
         <p>
