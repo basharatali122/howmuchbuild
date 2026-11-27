@@ -345,6 +345,13 @@ export default function HowToPourAConcreteSlabGuide() {
 
         <h2>Ready to plan your pour?</h2>
         <p>
+          Check what the job should cost first with our{" "}
+          <Link href="/guides/concrete-slab-cost-guide">
+            concrete slab cost guide
+          </Link>
+          , which has typical DIY vs. pro-installed ranges per square foot.
+        </p>
+        <p>
           Get your material quantities right first: the{" "}
           <Link href="/concrete-bags-calculator">
             concrete bags calculator

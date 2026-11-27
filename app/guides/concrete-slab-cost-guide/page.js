@@ -214,6 +214,13 @@ export default function ConcreteSlabCostGuide() {
           or <Link href="/concrete-calculator">concrete calculator</Link>{" "}
           before you price anything.
         </p>
+        <p>
+          Pouring the slab yourself? Our{" "}
+          <Link href="/guides/how-to-pour-a-concrete-slab">
+            step-by-step guide to pouring a concrete slab
+          </Link>{" "}
+          walks through layout, forms, pouring, finishing, and curing.
+        </p>
 
         <h2>How to keep the cost down</h2>
         <ul>
