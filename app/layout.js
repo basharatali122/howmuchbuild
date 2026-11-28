@@ -46,6 +46,7 @@ export const metadata = {
     follow: true,
   },
   verification: {
+    google: "Z9nBbDLGlHmUVDoUNzO3rvQFiLGjav3IB0gVxsgMjIc",
     other: {
       "p:domain_verify": "395d1f21a143ef174b6cfbbdbb9e571b",
     },
