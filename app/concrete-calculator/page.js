@@ -137,14 +137,15 @@ export default function ConcreteCalculatorPage() {
 
       <p className="eyebrow">Free calculator</p>
       <h1 className="max-w-3xl text-3xl sm:text-4xl">
-        Concrete Calculator: Cubic Yards, Volume &amp; Cost
+        How Many Cubic Yards of Concrete Do I Need?
       </h1>
       <p className="mt-4 max-w-3xl text-lg leading-relaxed text-slate-600">
-        Ready-mix plants sell concrete by the cubic yard, so this calculator
-        starts from volume: enter your slab, wall, footing, or column
-        dimensions and get cubic yards, bag equivalents, and an optional cost
-        estimate from your quoted price per yard. Need bag counts first?
-        Try the <Link href="/concrete-bags-calculator">concrete bags calculator</Link> instead.
+        A 12x12 ft patio, 6 inches thick, needs 2.67 cubic yards of
+        concrete (72 cubic feet), or 120 bags of 80 lb mix, 132 with a 10%
+        waste allowance. At nearly 3 cubic yards, this pour is solidly in
+        ready-mix territory. Need bag counts first? Try the{" "}
+        <Link href="/concrete-bags-calculator">concrete bags calculator</Link>{" "}
+        instead.
       </p>
 
       <div className="mt-4">

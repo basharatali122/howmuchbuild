@@ -132,14 +132,12 @@ export default function FenceCalculatorPage() {
 
       <p className="eyebrow">Free calculator</p>
       <h1 className="max-w-3xl text-3xl sm:text-4xl">
-        Fence Calculator: Posts, Pickets, Rails &amp; Concrete
+        How Many Fence Pickets Do I Need?
       </h1>
       <p className="mt-4 max-w-3xl text-lg leading-relaxed text-slate-600">
-        Measure your run in linear feet and get a complete wood-fence material
-        list: posts and sections, pickets, horizontal rails, gate posts, and
-        the concrete per hole — with hole volume minus post displacement, so
-        the bag count is honest. Everything is rounded up and the arithmetic
-        is shown in full.
+        A 100 ft privacy fence, 6 ft tall, needs 219 pickets, 16 posts, and
+        39 rails (312 linear feet of 2x4), with 8-ft post spacing and one
+        gate. Each post takes 4 bags of 80 lb concrete, 57 bags in total.
       </p>
 
       <div className="mt-4">

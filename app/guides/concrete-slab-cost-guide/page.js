@@ -95,10 +95,10 @@ export default function ConcreteSlabCostGuide() {
         How Much Does a Concrete Slab Cost?
       </h1>
       <p className="mt-4 max-w-3xl text-lg leading-relaxed text-slate-600">
-        A concrete slab can cost $6 or $20 per square foot depending on
-        thickness, site prep, finish, and who does the work. Here are the
-        typical US price ranges, what drives them, and a worked example so
-        you can sanity-check any quote.
+        A concrete slab costs $6 to $12 per square foot installed for a
+        basic 4-inch broom-finish slab, or $600 to $1,200 for a 100 sq ft
+        patio. DIY materials for the same slab run $200 to $500. Prices
+        vary by region, site conditions, and finish level.
       </p>
       <div className="mt-4">
         <AuthorByline />

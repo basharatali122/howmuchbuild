@@ -136,14 +136,13 @@ export default function DeckCalculatorPage() {
 
       <p className="eyebrow">Free calculator</p>
       <h1 className="max-w-3xl text-3xl sm:text-4xl">
-        Deck Calculator: Full Material Takeoff
+        How Many Deck Boards Do I Need?
       </h1>
       <p className="mt-4 max-w-3xl text-lg leading-relaxed text-slate-600">
-        Enter your deck dimensions and get a complete bill of materials —
-        decking boards, joists, rim boards, posts and footings, screws, and
-        railing balusters. Every count is rounded up and the full arithmetic
-        is shown so you can check it yourself. The math runs entirely in
-        your browser.
+        A 12x10 ft deck with 5/4x6 decking needs 21 deck boards, 10 joists,
+        6 posts, and 420 screws, plus 4 rim boards, 6 footings, and 48
+        balusters. Boards run along the 12-ft length with joists spaced 16
+        inches on center.
       </p>
 
       <div className="mt-4">
