@@ -140,11 +140,15 @@ export default function ConcreteBagsCalculatorPage() {
         How Many Bags of Concrete Do I Need?
       </h1>
       <p className="mt-4 max-w-3xl text-lg leading-relaxed text-slate-600">
+        A 10×10 ft slab, 4 inches thick, needs 56 bags of 80 lb concrete
+        mix, 75 bags of 60 lb, or 112 bags of 40 lb. That is 33.33 cubic
+        feet, or 1.235 cubic yards, before waste. With a 10% waste
+        allowance, plan on 62 bags of 80 lb, 82 of 60 lb, or 123 of 40 lb.
         Enter your slab, wall, footing, sonotube, or fence-post dimensions
-        below and get an exact bag count for 40, 60, and 80&nbsp;lb bags —
-        always rounded up, with an adjustable waste allowance and an optional
-        cost estimate. No sign-up: the math runs entirely in your browser, and the dimensions you enter never leave your device.
-        your browser.
+        below and get an exact bag count for 40, 60, and 80 lb bags, always
+        rounded up, with an adjustable waste allowance and an optional cost
+        estimate. No sign-up: the math runs entirely in your browser, and
+        the dimensions you enter never leave your device.
       </p>
 
       <div className="mt-4">

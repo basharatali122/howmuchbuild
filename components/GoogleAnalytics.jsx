@@ -1,7 +1,7 @@
 import Script from "next/script";
 
 // Google Analytics 4 measurement ID (public identifier, safe in page source).
-const GA_ID = "G-021BBSF5S5";
+const GA_ID = "G-8NY4Q65K7W";
 
 export default function GoogleAnalytics() {
   return (
