@@ -128,6 +128,15 @@ export default function HowToPourAConcreteSlabGuide() {
         How to Pour a Concrete Slab: A Step-by-Step Guide
       </h1>
       <p className="mt-4 max-w-3xl text-lg leading-relaxed text-slate-600">
+        To install a concrete slab yourself, plan the size and thickness,
+        call 811 before you dig, lay a 4-inch compacted gravel base, set
+        level forms, place mesh or rebar in the middle of the slab, then
+        pour, screed, float, cut control joints, and cure it, keeping foot
+        traffic off for 24 to 48 hours. It is realistic for a small patio
+        or shed slab. Anything structural, such as a foundation, needs a
+        professional engineer.
+      </p>
+      <p className="mt-4 max-w-3xl text-lg leading-relaxed text-slate-600">
         Pouring a small concrete slab — a patio, a shed floor, a pad for a
         generator or air conditioner — is one of the most rewarding DIY
         projects there is. Get the sequence right and it is straightforward;
